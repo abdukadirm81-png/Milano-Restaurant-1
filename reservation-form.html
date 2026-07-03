@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Table | Taste & Dine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><h1>Milano Restaurant</h1></div>
+            <ul>
+                <li><a href="index.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="Reservation-form.html" >Reservation</a></li>
+                <li><a href="Location-map.html">Location</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Table Reservation</h2>
+            <p>Sii qabso miiskaaga inta aadan iman.</p>
+        </section>
+
+        <section class="form-container">
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Reservation Details</legend>
+                    
+                    <div class="form-group">
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Ahmed Ali" required minlength="4">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" placeholder="student@just.edu.so" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Number of Guests:</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">-- Choose Seats --</option>
+                            <option value="2">2 Persons</option>
+                            <option value="4">4 Persons</option>
+                            <option value="6">6+ Persons</option>
+                        </select>
+                    </div>
+
+                    <div class="radio-group">
+                        <p>Seating Preference:</p>
+                        <input type="radio" id="indoor" name="seating" value="indoor" checked>
+                        <label for="indoor">Indoor</label>
+                        <input type="radio" id="outdoor" name="seating" value="outdoor">
+                        <label for="outdoor">Outdoor Garden</label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Special Notes:</label>
+                        <textarea id="notes" name="notes" rows="4" placeholder="Any allergic requirements or requests"></textarea>
+                    </div>
+
+                    <button type="submit">Confirm My Booking</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2026 Taste & Dine Cafe.</p></footer>
+</body>
+</html>
